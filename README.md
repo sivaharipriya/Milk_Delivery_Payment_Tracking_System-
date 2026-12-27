@@ -20,3 +20,7 @@ A milk delivery and payment tracking dashboard built using MS Excel.
 1. Dashboard - Summary and chart
 2. Daily_Delivery - Daily delivery records
 3. Customer_Master - Customer details
+
+## Dashboard
+
+![Dashboard](Dashboard.png)
